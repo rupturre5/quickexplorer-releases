@@ -4,17 +4,26 @@ A file manager for Windows that looks like the Explorer of Windows 11 and, with 
 panels. Free, with no licence keys and no plugins to install.
 
 This repository holds only the program files; the source code is not public.
+The "Source code" archives are added by GitHub to every release and cannot be removed; here they hold only the README, LICENSE and NOTICE.
 
-## Download QuickExplorer 1.0.9
+## Download QuickExplorer 1.0.11
 
 Click a file name to download it. Older versions are under [Releases](https://github.com/rupturre5/quickexplorer-releases/releases).
 
 | File | For | Size | SHA-256 |
 |---|---|---|---|
-| [QuickExplorer-Setup-1.0.9.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.0.9/QuickExplorer-Setup-1.0.9.exe) | install or update | 68.5 MB | `91c62636f42e3a615c796537188565d33cb43395171fe1dc5bc840a9226a0a41` |
-| [QuickExplorer-1.0.9-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.0.9/QuickExplorer-1.0.9-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.4 MB | `b0e5ea253e0f5554d70a7abfa257e8d9148e1fed5c9c3b90f45af8d636ca56bf` |
+| [QuickExplorer-Setup-1.0.11.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.0.11/QuickExplorer-Setup-1.0.11.exe) | install or update | 68.5 MB | `c845f414ddb7188186963046e3994d53743bf26a1b507af7fb67ed427a34600c` |
+| [QuickExplorer-1.0.11-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.0.11/QuickExplorer-1.0.11-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.4 MB | `8c1379148d778754c7d1a47ebe8410cafd6e8ca443fcd4e98714f92b4bf5bc19` |
 
 The files are not signed, so Windows may warn at the first start.
+
+### What's new in 1.0.11
+
+- Search: a button in the search box chooses what to look for: pictures, videos, music, documents, archives, programs or folders. It works on servers too.
+- Settings, Search: hidden files, system files and OneDrive can be left out of the index, and you choose how often it is brought up to date.
+- Settings, Explorer: QuickExplorer in the place of Windows Explorer, one thing at a time: folders and drives, Win+E, "Show in folder", an entry in Explorer's right-click menu, and starting with Windows. One button gives everything back.
+- Folders from other programs open in a new tab or in a new window, as you choose.
+- Nilesoft Shell, when it is installed, is no longer loaded into the program.
 
 ### What's new in 1.0.9
 
