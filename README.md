@@ -8,7 +8,7 @@ The "Source code" archives are added by GitHub to every release and cannot be re
 
 ## Download QuickExplorer 1.0.11
 
-Click a file name to download it. Older versions are under [Releases](https://github.com/rupturre5/quickexplorer-releases/releases).
+Click a file name to download it. Only the latest version is kept here.
 
 | File | For | Size | SHA-256 |
 |---|---|---|---|
