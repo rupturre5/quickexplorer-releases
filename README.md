@@ -6,16 +6,22 @@ panels. Free, with no licence keys and no plugins to install.
 This repository holds only the program files; the source code is not public.
 The "Source code" archives are added by GitHub to every release and cannot be removed; here they hold only the README, LICENSE and NOTICE.
 
-## Download QuickExplorer 1.0.11
+## Download QuickExplorer 1.0.13
 
 Click a file name to download it. Only the latest version is kept here.
 
 | File | For | Size | SHA-256 |
 |---|---|---|---|
-| [QuickExplorer-Setup-1.0.11.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.0.11/QuickExplorer-Setup-1.0.11.exe) | install or update | 68.5 MB | `c845f414ddb7188186963046e3994d53743bf26a1b507af7fb67ed427a34600c` |
-| [QuickExplorer-1.0.11-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.0.11/QuickExplorer-1.0.11-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.4 MB | `8c1379148d778754c7d1a47ebe8410cafd6e8ca443fcd4e98714f92b4bf5bc19` |
+| [QuickExplorer-Setup-1.0.13.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.0.13/QuickExplorer-Setup-1.0.13.exe) | install or update | 68.6 MB | `bd498668f40c4f01ca280f7d80953a1b4c59b4a96abadc617b77b0307365a405` |
+| [QuickExplorer-1.0.13-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.0.13/QuickExplorer-1.0.13-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.5 MB | `2825c0f1b0db4d8e6a0fb2051a55aef7fd448dbb50eaaed92cdd830bc829ea8a` |
 
 The files are not signed, so Windows may warn at the first start.
+
+### What's new in 1.0.13
+
+- Settings, About: a button looks for a new version, downloads it, installs it and starts the program again.
+- Settings, About: "Update automatically", off at first: looks after the start and once a day, and installs when you close the program. The file is installed only when its SHA-256 is the one published here.
+- Both are for the program installed for your account; the portable one and the one installed for all users open the download page.
 
 ### What's new in 1.0.11
 
