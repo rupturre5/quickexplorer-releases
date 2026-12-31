@@ -6,16 +6,23 @@ panels. Free, with no licence keys and no plugins to install.
 This repository holds only the program files; the source code is not public.
 The "Source code" archives are added by GitHub to every release and cannot be removed; here they hold only the README, LICENSE and NOTICE.
 
-## Download QuickExplorer 1.1.1
+## Download QuickExplorer 1.2.0
 
 Click a file name to download it. Only the latest version is kept here.
 
 | File | For | Size | SHA-256 |
 |---|---|---|---|
-| [QuickExplorer-Setup-1.1.1.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.1.1/QuickExplorer-Setup-1.1.1.exe) | install or update | 68.9 MB | `743d341808ebfb9175b2c6a8fbea67b5f480b95a6442da1cc9c29e3650701305` |
-| [QuickExplorer-1.1.1-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.1.1/QuickExplorer-1.1.1-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.5 MB | `a15ab4aa03f97d62f64d0aa1831ed6ee6e48760be2a09db0beb8d5720210fcc7` |
+| [QuickExplorer-Setup-1.2.0.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.0/QuickExplorer-Setup-1.2.0.exe) | install or update | 69.8 MB | `dfce6165a6c12497b449b6ff6e0fac7133dfbd6b132849ea1dff89de0a30461b` |
+| [QuickExplorer-1.2.0-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.0/QuickExplorer-1.2.0-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.9 MB | `4af12bc6ec26b8a46dbfa37e5105a7f34cb71e11068f9892bbe9be12379d378b` |
 
 The files are not signed, so Windows may warn at the first start.
+
+### What's new in 1.2.0
+
+- New: a photo viewer. A double-click or Enter on a picture shows it over the whole screen; the arrow keys and the mouse wheel lead through the pictures of the folder, a click zooms in where the mouse is, and Esc returns to the list with that picture selected. The keys follow FastStone Image Viewer.
+- It reads JPEG, PNG, GIF, WebP (also moving ones), BMP, TIFF and ICO by itself, and HEIC and AVIF where Windows has the extension from the Microsoft Store. Turning a picture only changes the view, never the file. A picture from a server or an archive is shown alone, without the others of its folder.
+- Settings has a page for it, Photos, where it can also be switched off; the help has a chapter with its keys, in all 12 languages.
+- Long lists in the settings open higher, so that all their lines are seen.
 
 ### What's new in 1.1.1
 
@@ -68,6 +75,7 @@ The files are not signed, so Windows may warn at the first start.
 - **Search:** finds names while you type, from an index of the drives, and texts inside files.
 - **Servers:** FTP, FTPS, SFTP, SCP, NFS and S3 in the right panel, with saved sessions.
 - **Archives:** ZIP, TAR and TAR.GZ open as folders; RAR, 7-Zip and GZ can be read and unpacked; ISO images open as drives.
+- **Photo viewer:** pictures over the whole screen, the others of the folder one key away.
 - **Preview and editor:** pictures, texts and music, and a text editor with colours for about 30 languages.
 - **Languages:** Bulgarian, Croatian, Czech, English, German, Greek, Hungarian, Polish, Romanian, Serbian, Slovak and Slovenian.
 
