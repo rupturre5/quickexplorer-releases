@@ -6,16 +6,23 @@ panels. Free, with no licence keys and no plugins to install.
 This repository holds only the program files; the source code is not public.
 The "Source code" archives are added by GitHub to every release and cannot be removed; here they hold only the README, LICENSE and NOTICE.
 
-## Download QuickExplorer 1.0.14
+## Download QuickExplorer 1.1.0
 
 Click a file name to download it. Only the latest version is kept here.
 
 | File | For | Size | SHA-256 |
 |---|---|---|---|
-| [QuickExplorer-Setup-1.0.14.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.0.14/QuickExplorer-Setup-1.0.14.exe) | install or update | 68.7 MB | `ec2c5d6a5e112c57efb215602fd914666834b835cbcc2759cad064f9ea40ea44` |
-| [QuickExplorer-1.0.14-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.0.14/QuickExplorer-1.0.14-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.5 MB | `3a7e0a79f723eb239f43dbb40348a5e699388a9869dc08c0c2128327ebc266b0` |
+| [QuickExplorer-Setup-1.1.0.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.1.0/QuickExplorer-Setup-1.1.0.exe) | install or update | 68.7 MB | `0b9eba7feb4f34c4a830d3ee589e266d9cc36f54c41e08ea80b7ee44a4a8f141` |
+| [QuickExplorer-1.1.0-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.1.0/QuickExplorer-1.1.0-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.5 MB | `5770349a1b23fab15f8079e6dc8873adc0b10140d575c2feb09a9332ac0ee2c2` |
 
 The files are not signed, so Windows may warn at the first start.
+
+### What's new in 1.1.0
+
+- Opening and closing tabs no longer leaves memory behind, and the program needs a little less memory (about 74 MB instead of 77 MB right after the start on our test computer).
+- Updates from Settings, About also work when the program is installed for all users: Windows asks for an administrator, then the new version is installed and started. "Update automatically" works there too.
+- "Empty Recycle Bin" is in the right-click menu of the Recycle Bin on the left.
+- The log says how long each step of the start took.
 
 ### What's new in 1.0.14
 
