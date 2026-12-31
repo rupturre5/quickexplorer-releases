@@ -6,16 +6,22 @@ panels. Free, with no licence keys and no plugins to install.
 This repository holds only the program files; the source code is not public.
 The "Source code" archives are added by GitHub to every release and cannot be removed; here they hold only the README, LICENSE and NOTICE.
 
-## Download QuickExplorer 1.1.0
+## Download QuickExplorer 1.1.1
 
 Click a file name to download it. Only the latest version is kept here.
 
 | File | For | Size | SHA-256 |
 |---|---|---|---|
-| [QuickExplorer-Setup-1.1.0.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.1.0/QuickExplorer-Setup-1.1.0.exe) | install or update | 68.7 MB | `0b9eba7feb4f34c4a830d3ee589e266d9cc36f54c41e08ea80b7ee44a4a8f141` |
-| [QuickExplorer-1.1.0-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.1.0/QuickExplorer-1.1.0-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.5 MB | `5770349a1b23fab15f8079e6dc8873adc0b10140d575c2feb09a9332ac0ee2c2` |
+| [QuickExplorer-Setup-1.1.1.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.1.1/QuickExplorer-Setup-1.1.1.exe) | install or update | 68.9 MB | `743d341808ebfb9175b2c6a8fbea67b5f480b95a6442da1cc9c29e3650701305` |
+| [QuickExplorer-1.1.1-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.1.1/QuickExplorer-1.1.1-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.5 MB | `a15ab4aa03f97d62f64d0aa1831ed6ee6e48760be2a09db0beb8d5720210fcc7` |
 
 The files are not signed, so Windows may warn at the first start.
+
+### What's new in 1.1.1
+
+- The window always opens wholly on one screen, the one where the mouse is, so that its minimise, maximise and close buttons are in reach. Before, on small or enlarged screens it could open partly over the edge. The editor's window does the same.
+- A file that appears in a folder at the very moment the folder is opened is no longer missing from the list. On a busy computer it could stay away until a refresh.
+- When a transfer with a server stands still for a minute, the log says so, with the step and the file it stopped at.
 
 ### What's new in 1.1.0
 
