@@ -4,15 +4,16 @@ Licensed under the Apache License, Version 2.0 (see LICENSE).
 
 It contains parts of these projects by the same author:
 
-QuickCopy    Apache-2.0    https://github.com/rupturre5/quickcopy      local copying, the installer
-S3 Tool      Apache-2.0    https://github.com/rupturre5/s3tool         FTP, SFTP, SCP, NFS and S3, the themes
-QuickSearch                https://github.com/rupturre5/quicksearch    the search index
+QuickCopy    Apache-2.0    https://github.com/rupturre5/quickcopy-releases    local copying, the installer
+S3 Tool      Apache-2.0    https://github.com/rupturre5/s3tool-releases       FTP, SFTP, SCP, NFS and S3, the themes
+QuickSearch                https://github.com/rupturre5/quicksearch-releases  the search index
 
 Among the libraries in it:
 
 rars           Apache-2.0    https://github.com/bitplane/rars           reading RAR archives
 sevenz-rust2   Apache-2.0    https://github.com/hasenbanck/sevenz-rust  reading 7-Zip archives
 similar        Apache-2.0    https://github.com/mitsuhiko/similar        what differs between two files
+image          MIT or Apache-2.0    https://github.com/image-rs/image    WebP and moving GIF pictures
 ropey          MIT           https://github.com/cessen/ropey             the text in the editor
 
 The editor follows the ways of Scintilla (https://www.scintilla.org) and contains none of its code.

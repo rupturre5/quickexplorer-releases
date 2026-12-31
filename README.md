@@ -6,16 +6,22 @@ panels. Free, with no licence keys and no plugins to install.
 This repository holds only the program files; the source code is not public.
 The "Source code" archives are added by GitHub to every release and cannot be removed; here they hold only the README, LICENSE and NOTICE.
 
-## Download QuickExplorer 1.2.1
+## Download QuickExplorer 1.2.3
 
 Click a file name to download it. Only the latest version is kept here.
 
 | File | For | Size | SHA-256 |
 |---|---|---|---|
-| [QuickExplorer-Setup-1.2.1.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.1/QuickExplorer-Setup-1.2.1.exe) | install or update | 70.2 MB | `0aff6e23afc3e49edc044a4d632f70434ad22501bc2d501784341096177f49a2` |
-| [QuickExplorer-1.2.1-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.1/QuickExplorer-1.2.1-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.9 MB | `b2309de4b479a342cc2ed5a701a373a8a7d53fc3a9fe2c73417246f11502be5c` |
+| [QuickExplorer-Setup-1.2.3.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.3/QuickExplorer-Setup-1.2.3.exe) | install or update | 70.2 MB | `b4a4d35ae0d42c03c53f627c72f463104c8ff86820d27294da6fa11622fbcfaf` |
+| [QuickExplorer-1.2.3-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.3/QuickExplorer-1.2.3-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.9 MB | `294ad07e0431fcaf3fbefc3568116050d08faf6f9d9bbb942b0ecd90406a108e` |
 
 The files are not signed, so Windows may warn at the first start.
+
+### What's new in 1.2.3
+
+- Photo viewer: a double-click on the picture leads back to the list, with that picture selected.
+- Repaired: a picture of a server or an archive that was opened from the viewer in the Windows program and changed there can be put back again. (In 1.2.0 and 1.2.1 the change stayed on this computer.)
+- Repaired: the links under Settings > About to QuickCopy, S3 Tool and QuickSearch lead to their public pages.
 
 ### What's new in 1.2.1
 
