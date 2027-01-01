@@ -1,6 +1,6 @@
 # QuickExplorer
 
-A file manager for Windows that looks like the Explorer of Windows 11 and, with **F9**, becomes a manager with two
+A file manager for Windows and Linux that looks like the Explorer of Windows 11 and, with **F9**, becomes a manager with two
 panels. Free, with no licence keys and no plugins to install.
 
 This repository holds only the program files; the source code is not public.
@@ -10,12 +10,30 @@ The "Source code" archives are added by GitHub to every release and cannot be re
 
 Click a file name to download it. Only the latest version is kept here.
 
+### Windows
+
 | File | For | Size | SHA-256 |
 |---|---|---|---|
 | [QuickExplorer-Setup-1.2.3.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.3/QuickExplorer-Setup-1.2.3.exe) | install or update | 70.2 MB | `b4a4d35ae0d42c03c53f627c72f463104c8ff86820d27294da6fa11622fbcfaf` |
 | [QuickExplorer-1.2.3-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.3/QuickExplorer-1.2.3-portable.zip) | unpack and run, without installing; the settings stay in its folder | 24.9 MB | `294ad07e0431fcaf3fbefc3568116050d08faf6f9d9bbb942b0ecd90406a108e` |
 
 The files are not signed, so Windows may warn at the first start.
+
+### Linux
+
+| File | For | Install | Size | SHA-256 |
+|---|---|---|---|---|
+| [quickexplorer_1.2.3_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.3/quickexplorer_1.2.3_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.2.3_amd64.deb` | 29.9 MB | `1f9c1ad0d0f4ace44d4bfe4089480e3d1d7043bba30dc1b4891157bd65180e47` |
+| [quickexplorer-1.2.3-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.3/quickexplorer-1.2.3-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.2.3-1.x86_64.rpm` | 27.4 MB | `fa02d190cb4c417a65d3cdc7f4daf200cf82b7ae3fbeabbb48073d0f3132d6a3` |
+| [QuickExplorer-1.2.3-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.3/QuickExplorer-1.2.3-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.0 MB | `a4a42dddecd0abf52de50fcaef701280403ebd2eb2bbf9c78b1e5d5c6b6e333c` |
+
+64-bit (x86-64), with glibc 2.28 or later: Debian 10, Ubuntu 18.10, RHEL 8 and newer. The packages are not signed.
+
+Not in the version for Linux yet: playing music in the preview, dragging files to other programs, HEIC and AVIF pictures, phones and cameras as devices of their own, and the right-click commands of other programs.
+
+Tested on Ubuntu 22.04 (GNOME) only. The .rpm was not installed on a real system yet, and Windows shares and the work as administrator (`pkexec`) were checked less than the rest.
+
+On X11 without a graphics card (many virtual machines), the window manager of GNOME 42 keeps some memory for every redraw of any OpenGL window, so also of this one. In a Wayland session this was not seen.
 
 ### What's new in 1.2.3
 

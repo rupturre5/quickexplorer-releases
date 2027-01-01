@@ -6,7 +6,7 @@ It contains parts of these projects by the same author:
 
 QuickCopy    Apache-2.0    https://github.com/rupturre5/quickcopy-releases    local copying, the installer
 S3 Tool      Apache-2.0    https://github.com/rupturre5/s3tool-releases       FTP, SFTP, SCP, NFS and S3, the themes
-QuickSearch                https://github.com/rupturre5/quicksearch-releases  the search index
+QuickSearch  Apache-2.0    https://github.com/rupturre5/quicksearch-releases  the search index
 
 Among the libraries in it:
 
@@ -14,6 +14,10 @@ rars           Apache-2.0    https://github.com/bitplane/rars           reading 
 sevenz-rust2   Apache-2.0    https://github.com/hasenbanck/sevenz-rust  reading 7-Zip archives
 similar        Apache-2.0    https://github.com/mitsuhiko/similar        what differs between two files
 image          MIT or Apache-2.0    https://github.com/image-rs/image    WebP and moving GIF pictures
+resvg          MIT or Apache-2.0    https://github.com/linebender/resvg      the icons of the desktop's theme
 ropey          MIT           https://github.com/cessen/ropey             the text in the editor
+
+The signs on the buttons are from Fluent UI System Icons (https://github.com/microsoft/fluentui-system-icons), MIT,
+Copyright (c) 2020 Microsoft Corporation.
 
 The editor follows the ways of Scintilla (https://www.scintilla.org) and contains none of its code.
