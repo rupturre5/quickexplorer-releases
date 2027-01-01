@@ -6,7 +6,7 @@ panels. Free, with no licence keys and no plugins to install.
 This repository holds only the program files; the source code is not public.
 The "Source code" archives are added by GitHub to every release and cannot be removed; here they hold only the README, LICENSE and NOTICE.
 
-## Download QuickExplorer 1.2.7
+## Download QuickExplorer 1.2.8
 
 Click a file name to download it. Only the latest version is kept here.
 
@@ -14,8 +14,8 @@ Click a file name to download it. Only the latest version is kept here.
 
 | File | For | Size | SHA-256 |
 |---|---|---|---|
-| [QuickExplorer-Setup-1.2.7.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.7/QuickExplorer-Setup-1.2.7.exe) | install or update | 70.5 MB | `5f0661c601e39edc58fc8d49ca4aca3ff568dc4a72e4ce6c84d24f5ba2ee4356` |
-| [QuickExplorer-1.2.7-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.7/QuickExplorer-1.2.7-portable.zip) | unpack and run, without installing; the settings stay in its folder | 25.0 MB | `6cb19f2dd280a686077f67f8e2978b9ffb02d8f3739a99150d706aeb720d9f24` |
+| [QuickExplorer-Setup-1.2.8.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.8/QuickExplorer-Setup-1.2.8.exe) | install or update | 72.2 MB | `2b24297cb5601237b52f02eab423be203c403c60254ae9c7eb499f099163308c` |
+| [QuickExplorer-1.2.8-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.8/QuickExplorer-1.2.8-portable.zip) | unpack and run, without installing; the settings stay in its folder | 25.6 MB | `a89dd4342498c196441f4e7fe86de9816e38c01dcd0b83cca2f21275a2593655` |
 
 The files are not signed, so Windows may warn at the first start.
 
@@ -23,9 +23,9 @@ The files are not signed, so Windows may warn at the first start.
 
 | File | For | Install | Size | SHA-256 |
 |---|---|---|---|---|
-| [quickexplorer_1.2.3_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.7/quickexplorer_1.2.3_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.2.3_amd64.deb` | 29.9 MB | `1f9c1ad0d0f4ace44d4bfe4089480e3d1d7043bba30dc1b4891157bd65180e47` |
-| [quickexplorer-1.2.3-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.7/quickexplorer-1.2.3-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.2.3-1.x86_64.rpm` | 27.4 MB | `fa02d190cb4c417a65d3cdc7f4daf200cf82b7ae3fbeabbb48073d0f3132d6a3` |
-| [QuickExplorer-1.2.3-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.7/QuickExplorer-1.2.3-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.0 MB | `a4a42dddecd0abf52de50fcaef701280403ebd2eb2bbf9c78b1e5d5c6b6e333c` |
+| [quickexplorer_1.2.3_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.8/quickexplorer_1.2.3_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.2.3_amd64.deb` | 29.9 MB | `1f9c1ad0d0f4ace44d4bfe4089480e3d1d7043bba30dc1b4891157bd65180e47` |
+| [quickexplorer-1.2.3-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.8/quickexplorer-1.2.3-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.2.3-1.x86_64.rpm` | 27.4 MB | `fa02d190cb4c417a65d3cdc7f4daf200cf82b7ae3fbeabbb48073d0f3132d6a3` |
+| [QuickExplorer-1.2.3-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.8/QuickExplorer-1.2.3-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.0 MB | `a4a42dddecd0abf52de50fcaef701280403ebd2eb2bbf9c78b1e5d5c6b6e333c` |
 
 64-bit (x86-64), with glibc 2.28 or later: Debian 10, Ubuntu 18.10, RHEL 8 and newer. The packages are not signed.
 
@@ -34,6 +34,17 @@ Not in the version for Linux yet: playing music in the preview, dragging files t
 Tested on Ubuntu 22.04 (GNOME) only. The .rpm was not installed on a real system yet, and Windows shares and the work as administrator (`pkexec`) were checked less than the rest.
 
 On X11 without a graphics card (many virtual machines), the window manager of GNOME 42 keeps some memory for every redraw of any OpenGL window, so also of this one. In a Wayland session this was not seen.
+
+### What's new in 1.2.8 (Windows)
+
+- Transfers: copying with the built-in engine can now be paused, resumed and cancelled, also to and from SFTP, SCP, FTP, NFS and S3.
+- Transfers: the new list under Tools > Transfers (Ctrl+J) shows what is running, paused, finished, failed or interrupted. A transfer that was interrupted, for example because the program was closed, can be continued from there. "Clear list" removes those that are over.
+- Transfers: a file that somebody changed at the destination in the meantime is not overwritten when a transfer is continued; it is reported.
+- Transfers: uploads of 500 MB and more to SFTP and NFS start that file again after a pause. Copies to a phone are in the list, but cannot be continued after an interruption.
+- Phones: a folder with pictures shows its first files at once, while the rest is still being read, and Large icons and Extra large icons show the pictures of the phone.
+- Phones: deleting no longer reports an error for files that were in fact deleted.
+- NFS: cancelling a transfer no longer disturbs the connection that shows the folders.
+- The gear for the general settings is larger.
 
 ### What's new in 1.2.7 (Windows)
 
