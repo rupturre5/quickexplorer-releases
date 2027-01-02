@@ -6,7 +6,7 @@ panels. Free, with no licence keys and no plugins to install.
 This repository holds only the program files; the source code is not public.
 The "Source code" archives are added by GitHub to every release and cannot be removed; here they hold only the README, LICENSE and NOTICE.
 
-## Download QuickExplorer 1.2.10
+## Download QuickExplorer 1.3.0
 
 Click a file name to download it. Only the latest version is kept here.
 
@@ -14,8 +14,8 @@ Click a file name to download it. Only the latest version is kept here.
 
 | File | For | Size | SHA-256 |
 |---|---|---|---|
-| [QuickExplorer-Setup-1.2.10.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.10/QuickExplorer-Setup-1.2.10.exe) | install or update | 71.0 MB | `eab2851ab75e2cc921a59cbaa40796923927b3507f17379634efd24076912193` |
-| [QuickExplorer-1.2.10-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.10/QuickExplorer-1.2.10-portable.zip) | unpack and run, without installing; the settings stay in its folder | 25.2 MB | `9e261ed472f1c536169a82a0d0ae3ce5197850768008f25d750c48ecf56756d1` |
+| [QuickExplorer-Setup-1.3.0.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.0/QuickExplorer-Setup-1.3.0.exe) | install or update | 71.0 MB | `365cc5ccc95afdcc2a21638582d14dd4f4efad7c3dc2b8b4b50d61ce322a72c3` |
+| [QuickExplorer-1.3.0-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.0/QuickExplorer-1.3.0-portable.zip) | unpack and run, without installing; the settings stay in its folder | 25.2 MB | `9fb5346542f27dde047e7f42b92614a91ff65588d7b51d49c474822cc5b1e6a1` |
 
 The files are not signed, so Windows may warn at the first start.
 
@@ -23,9 +23,9 @@ The files are not signed, so Windows may warn at the first start.
 
 | File | For | Install | Size | SHA-256 |
 |---|---|---|---|---|
-| [quickexplorer_1.2.9_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.10/quickexplorer_1.2.9_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.2.9_amd64.deb` | 30.2 MB | `b68f805b00beb8aa8fc8955ac1bece4bef809809a98b9b11b1104fa33ff47838` |
-| [quickexplorer-1.2.9-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.10/quickexplorer-1.2.9-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.2.9-1.x86_64.rpm` | 27.6 MB | `e31595e5d014239cd40f6ab5b5cd15b67d91331801559d3aff0abff614818d98` |
-| [QuickExplorer-1.2.9-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.10/QuickExplorer-1.2.9-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.3 MB | `2966de89aef2c44d57b50a00d5879aa3c8abb39e965cd506a2e07f6c3f0e001e` |
+| [quickexplorer_1.2.9_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.0/quickexplorer_1.2.9_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.2.9_amd64.deb` | 30.2 MB | `b68f805b00beb8aa8fc8955ac1bece4bef809809a98b9b11b1104fa33ff47838` |
+| [quickexplorer-1.2.9-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.0/quickexplorer-1.2.9-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.2.9-1.x86_64.rpm` | 27.6 MB | `e31595e5d014239cd40f6ab5b5cd15b67d91331801559d3aff0abff614818d98` |
+| [QuickExplorer-1.2.9-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.0/QuickExplorer-1.2.9-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.3 MB | `2966de89aef2c44d57b50a00d5879aa3c8abb39e965cd506a2e07f6c3f0e001e` |
 
 64-bit (x86-64), with glibc 2.28 or later: Debian 10, Ubuntu 18.10, RHEL 8 and newer. The packages are not signed.
 
@@ -36,6 +36,14 @@ Not in the version for Linux yet: playing music in the preview, dragging files t
 Tested on Ubuntu 22.04 (GNOME) only. Phones were tested with a simulated one, not with a real one yet. The .rpm was not installed on a real system yet, and Windows shares and the work as administrator (`pkexec`) were checked less than the rest.
 
 On X11 without a graphics card (many virtual machines), the window manager of GNOME 42 keeps some memory for every redraw of any OpenGL window, so also of this one. In a Wayland session this was not seen.
+
+### What's new in 1.3.0 (Windows)
+
+- Phones: new small pictures, and pictures that are opened, no longer wait until the phone has told the sizes and dates of a whole large folder. In 1.2.10 the program could seem stuck there. A picture that is opened comes before the small ones.
+- Phones: what a phone is sending is read to its end when you go on to another picture, as some phones may not bear it when it is broken off; and a small picture that the phone did not give is asked for again.
+- These repairs were tested automatically, but not yet with a phone.
+- Small pictures in the lists may take up to 2 GB of memory; those not seen for longest leave first. Settings > View has a choice from 128 MB to 8 GB. They leave the memory 10 seconds after changing to Details or the tree.
+- With two panels, changing to Details changes both of them.
 
 ### What's new in 1.2.10 (Windows)
 
