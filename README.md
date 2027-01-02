@@ -19,13 +19,13 @@ Click a file name to download it. Only the latest version is kept here.
 
 The files are not signed, so Windows may warn at the first start.
 
-### Linux (still version 1.2.9)
+### Linux
 
 | File | For | Install | Size | SHA-256 |
 |---|---|---|---|---|
-| [quickexplorer_1.2.9_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.0/quickexplorer_1.2.9_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.2.9_amd64.deb` | 30.2 MB | `b68f805b00beb8aa8fc8955ac1bece4bef809809a98b9b11b1104fa33ff47838` |
-| [quickexplorer-1.2.9-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.0/quickexplorer-1.2.9-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.2.9-1.x86_64.rpm` | 27.6 MB | `e31595e5d014239cd40f6ab5b5cd15b67d91331801559d3aff0abff614818d98` |
-| [QuickExplorer-1.2.9-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.0/QuickExplorer-1.2.9-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.3 MB | `2966de89aef2c44d57b50a00d5879aa3c8abb39e965cd506a2e07f6c3f0e001e` |
+| [quickexplorer_1.3.0_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.0/quickexplorer_1.3.0_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.3.0_amd64.deb` | 30.2 MB | `760e1f6bcde4aa43c57bb629eb8c988ebf14acfa24aa881f248b5eccf09375f4` |
+| [quickexplorer-1.3.0-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.0/quickexplorer-1.3.0-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.3.0-1.x86_64.rpm` | 27.6 MB | `54c0104f4b7e477ffaf49f9853b7883a12f48ab3b629bbc7300eeb7a6ece400a` |
+| [QuickExplorer-1.3.0-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.0/QuickExplorer-1.3.0-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.3 MB | `3f761b25e988a9585d9d4cddfcfaf341a14b1d97d7a5566dce71eac761ef108b` |
 
 64-bit (x86-64), with glibc 2.28 or later: Debian 10, Ubuntu 18.10, RHEL 8 and newer. The packages are not signed.
 
@@ -37,11 +37,20 @@ Tested on Ubuntu 22.04 (GNOME) only. Phones were tested with a simulated one, no
 
 On X11 without a graphics card (many virtual machines), the window manager of GNOME 42 keeps some memory for every redraw of any OpenGL window, so also of this one. In a Wayland session this was not seen.
 
+### What's new in 1.3.0 (Linux, since 1.2.9)
+
+- Phones: the photo viewer goes through all the pictures of a phone's folder with the arrow keys and the mouse wheel, and can copy, move and delete them there. Deleting always asks first.
+- Phones: Ctrl+C, Ctrl+X and Ctrl+V work for the files of a phone in every view, for pasting in QuickExplorer. Other programs only get the names of the files.
+- Phones: small pictures, and pictures that are opened, no longer wait until the phone has told the sizes and dates of a whole large folder; and a small picture that the phone did not give is asked for again.
+- Small pictures in the lists may take up to 2 GB of memory; those not seen for longest leave first. Settings > View has a choice from 128 MB to 8 GB. They leave the memory 10 seconds after changing to Details or the tree.
+- With two panels, changing to Details changes both of them.
+- Files that are fetched for a moment lie in a temporary folder that only your user can read.
+
 ### What's new in 1.3.0 (Windows)
 
 - Phones: new small pictures, and pictures that are opened, no longer wait until the phone has told the sizes and dates of a whole large folder. In 1.2.10 the program could seem stuck there. A picture that is opened comes before the small ones.
 - Phones: what a phone is sending is read to its end when you go on to another picture, as some phones may not bear it when it is broken off; and a small picture that the phone did not give is asked for again.
-- These repairs were tested automatically, but not yet with a phone.
+- These repairs were confirmed on a real phone.
 - Small pictures in the lists may take up to 2 GB of memory; those not seen for longest leave first. Settings > View has a choice from 128 MB to 8 GB. They leave the memory 10 seconds after changing to Details or the tree.
 - With two panels, changing to Details changes both of them.
 
