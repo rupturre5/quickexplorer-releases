@@ -19,13 +19,13 @@ Click a file name to download it. Only the latest version is kept here.
 
 The files are not signed, so Windows may warn at the first start.
 
-### Linux (still version 1.3.0)
+### Linux
 
 | File | For | Install | Size | SHA-256 |
 |---|---|---|---|---|
-| [quickexplorer_1.3.0_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.5/quickexplorer_1.3.0_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.3.0_amd64.deb` | 30.2 MB | `760e1f6bcde4aa43c57bb629eb8c988ebf14acfa24aa881f248b5eccf09375f4` |
-| [quickexplorer-1.3.0-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.5/quickexplorer-1.3.0-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.3.0-1.x86_64.rpm` | 27.6 MB | `54c0104f4b7e477ffaf49f9853b7883a12f48ab3b629bbc7300eeb7a6ece400a` |
-| [QuickExplorer-1.3.0-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.5/QuickExplorer-1.3.0-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.3 MB | `3f761b25e988a9585d9d4cddfcfaf341a14b1d97d7a5566dce71eac761ef108b` |
+| [quickexplorer_1.3.5_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.5/quickexplorer_1.3.5_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.3.5_amd64.deb` | 30.2 MB | `c4d6817bc7243247f45964b1a9554265cd5f6f1d22bf52cd3ebe77d9ccd1cfd1` |
+| [quickexplorer-1.3.5-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.5/quickexplorer-1.3.5-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.3.5-1.x86_64.rpm` | 27.7 MB | `17b9099a4f52d0b9e93a1251dfc8f8d50de57d0ee0ae011e8ff7c3f108d79000` |
+| [QuickExplorer-1.3.5-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.5/QuickExplorer-1.3.5-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.3 MB | `66b9244046263d3ff746ba47d705d7aba83873d0a9e9bd2c3e85b02a76f8ee69` |
 
 64-bit (x86-64), with glibc 2.28 or later: Debian 10, Ubuntu 18.10, RHEL 8 and newer. The packages are not signed.
 
@@ -36,6 +36,15 @@ Not in the version for Linux yet: playing music in the preview, dragging files t
 Tested on Ubuntu 22.04 (GNOME) only. Phones were tested with a simulated one, not with a real one yet. The .rpm was not installed on a real system yet, and Windows shares and the work as administrator (`pkexec`) were checked less than the rest.
 
 On X11 without a graphics card (many virtual machines), the window manager of GNOME 42 keeps some memory for every redraw of any OpenGL window, so also of this one. In a Wayland session this was not seen.
+
+### What's new in 1.3.5 (Linux, since 1.3.0)
+
+- Settings, About: a new version is downloaded, checked and installed by the program itself, and then started; until now the button only opened the download page. With the .deb or .rpm the system asks for an administrator; what `./install.sh` installed for one user needs none. "Update automatically" works too. To come from 1.3.0, install this version by hand once.
+- Repaired: in 1.3.0, looking for a new version ended with an error when the public page had a newer version for Windows only.
+- Very large folders stay quick (measured on Windows with 50,000 files: with all of them selected, the window is redrawn in less than a millisecond instead of about 150), and the list is sorted on several processors.
+- A large folder of a share is shown while it is still being read, and so is a large folder of an S3 storage.
+- A file opened from an archive or a server always goes into a new temporary folder.
+- Repaired: after an update that came while the program was open, it could not ask for an administrator or open the editor until it was started again.
 
 ### What's new in 1.3.5 (Windows)
 
