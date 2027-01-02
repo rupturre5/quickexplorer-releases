@@ -6,7 +6,7 @@ panels. Free, with no licence keys and no plugins to install.
 This repository holds only the program files; the source code is not public.
 The "Source code" archives are added by GitHub to every release and cannot be removed; here they hold only the README, LICENSE and NOTICE.
 
-## Download QuickExplorer 1.3.3
+## Download QuickExplorer 1.3.5
 
 Click a file name to download it. Only the latest version is kept here.
 
@@ -14,8 +14,8 @@ Click a file name to download it. Only the latest version is kept here.
 
 | File | For | Size | SHA-256 |
 |---|---|---|---|
-| [QuickExplorer-Setup-1.3.3.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.3/QuickExplorer-Setup-1.3.3.exe) | install or update | 71.1 MB | `09aaaaf340bd85999666a1da4a043c2075c1be0f3b806d7c8ba788646ee74934` |
-| [QuickExplorer-1.3.3-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.3/QuickExplorer-1.3.3-portable.zip) | unpack and run, without installing; the settings stay in its folder | 25.2 MB | `9f6540a5718ecdc7ec6a387205f9704dae08107c21bef55e2602aed182177202` |
+| [QuickExplorer-Setup-1.3.5.exe](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.5/QuickExplorer-Setup-1.3.5.exe) | install or update | 71.1 MB | `97a043fda2af2bf25a1d33609a1400fc31fe84dc3abc0048afb9419793d5bdbe` |
+| [QuickExplorer-1.3.5-portable.zip](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.5/QuickExplorer-1.3.5-portable.zip) | unpack and run, without installing; the settings stay in its folder | 25.2 MB | `f480be583775bcd71cac4615fd6a3b95e495f9c535a3dae4bd3e75a5716a9ca0` |
 
 The files are not signed, so Windows may warn at the first start.
 
@@ -23,9 +23,9 @@ The files are not signed, so Windows may warn at the first start.
 
 | File | For | Install | Size | SHA-256 |
 |---|---|---|---|---|
-| [quickexplorer_1.3.0_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.3/quickexplorer_1.3.0_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.3.0_amd64.deb` | 30.2 MB | `760e1f6bcde4aa43c57bb629eb8c988ebf14acfa24aa881f248b5eccf09375f4` |
-| [quickexplorer-1.3.0-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.3/quickexplorer-1.3.0-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.3.0-1.x86_64.rpm` | 27.6 MB | `54c0104f4b7e477ffaf49f9853b7883a12f48ab3b629bbc7300eeb7a6ece400a` |
-| [QuickExplorer-1.3.0-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.3/QuickExplorer-1.3.0-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.3 MB | `3f761b25e988a9585d9d4cddfcfaf341a14b1d97d7a5566dce71eac761ef108b` |
+| [quickexplorer_1.3.0_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.5/quickexplorer_1.3.0_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.3.0_amd64.deb` | 30.2 MB | `760e1f6bcde4aa43c57bb629eb8c988ebf14acfa24aa881f248b5eccf09375f4` |
+| [quickexplorer-1.3.0-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.5/quickexplorer-1.3.0-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.3.0-1.x86_64.rpm` | 27.6 MB | `54c0104f4b7e477ffaf49f9853b7883a12f48ab3b629bbc7300eeb7a6ece400a` |
+| [QuickExplorer-1.3.0-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.3.5/QuickExplorer-1.3.0-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.3 MB | `3f761b25e988a9585d9d4cddfcfaf341a14b1d97d7a5566dce71eac761ef108b` |
 
 64-bit (x86-64), with glibc 2.28 or later: Debian 10, Ubuntu 18.10, RHEL 8 and newer. The packages are not signed.
 
@@ -36,6 +36,13 @@ Not in the version for Linux yet: playing music in the preview, dragging files t
 Tested on Ubuntu 22.04 (GNOME) only. Phones were tested with a simulated one, not with a real one yet. The .rpm was not installed on a real system yet, and Windows shares and the work as administrator (`pkexec`) were checked less than the rest.
 
 On X11 without a graphics card (many virtual machines), the window manager of GNOME 42 keeps some memory for every redraw of any OpenGL window, so also of this one. In a Wayland session this was not seen.
+
+### What's new in 1.3.5 (Windows)
+
+- Very large folders stay quick: with 50,000 files selected, the window is redrawn in less than a millisecond instead of about 150, and the list is sorted on several processors.
+- A large folder of a share is shown while it is still being read, and so is a large folder of an S3 storage: the first files no longer wait for the last one.
+- A file opened from an archive or a server always goes into a new temporary folder. Until now, what an earlier run had left there could, rarely, lead to a question whether to replace it.
+- Measured with 50,000 files on a disk and on a Windows share, and 5,000 on an S3 test server.
 
 ### What's new in 1.3.3 (Windows)
 
