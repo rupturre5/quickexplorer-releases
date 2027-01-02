@@ -42,7 +42,7 @@ On X11 without a graphics card (many virtual machines), the window manager of GN
 - Phones: the folder Camera is read ahead as soon as the memory of the phone is open, and DCIM is shown at once. When you get to Camera, its list is often there already.
 - Phones: a large folder is read one property at a time, so a picture that you open waits for one of these questions at most, and no longer for all of them.
 - Transfers on this computer are written down in the list before anything is copied. Until now, one could be missing from it when the program was ended by force in the first moment, on a busy computer.
-- Tested with a simulated phone with 3,000 pictures; not yet with a real one.
+- Tested with a simulated phone with 3,000 pictures, and confirmed on a real one: the folder with the pictures opens at once.
 
 ### What's new in 1.3.0 (Linux, since 1.2.9)
 
