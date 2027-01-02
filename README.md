@@ -19,21 +19,35 @@ Click a file name to download it. Only the latest version is kept here.
 
 The files are not signed, so Windows may warn at the first start.
 
-### Linux (version 1.2.3)
+### Linux
 
 | File | For | Install | Size | SHA-256 |
 |---|---|---|---|---|
-| [quickexplorer_1.2.3_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.9/quickexplorer_1.2.3_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.2.3_amd64.deb` | 29.9 MB | `1f9c1ad0d0f4ace44d4bfe4089480e3d1d7043bba30dc1b4891157bd65180e47` |
-| [quickexplorer-1.2.3-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.9/quickexplorer-1.2.3-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.2.3-1.x86_64.rpm` | 27.4 MB | `fa02d190cb4c417a65d3cdc7f4daf200cf82b7ae3fbeabbb48073d0f3132d6a3` |
-| [QuickExplorer-1.2.3-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.9/QuickExplorer-1.2.3-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.0 MB | `a4a42dddecd0abf52de50fcaef701280403ebd2eb2bbf9c78b1e5d5c6b6e333c` |
+| [quickexplorer_1.2.9_amd64.deb](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.9/quickexplorer_1.2.9_amd64.deb) | Debian, Ubuntu and alike | `sudo apt install ./quickexplorer_1.2.9_amd64.deb` | 30.2 MB | `b68f805b00beb8aa8fc8955ac1bece4bef809809a98b9b11b1104fa33ff47838` |
+| [quickexplorer-1.2.9-1.x86_64.rpm](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.9/quickexplorer-1.2.9-1.x86_64.rpm) | Fedora, RHEL and alike | `sudo dnf install ./quickexplorer-1.2.9-1.x86_64.rpm` | 27.6 MB | `e31595e5d014239cd40f6ab5b5cd15b67d91331801559d3aff0abff614818d98` |
+| [QuickExplorer-1.2.9-linux-x64.tar.gz](https://github.com/rupturre5/quickexplorer-releases/releases/download/v1.2.9/QuickExplorer-1.2.9-linux-x64.tar.gz) | any other, or without an administrator | `./install.sh` in the unpacked folder (`./install.sh --uninstall` removes it) | 41.3 MB | `2966de89aef2c44d57b50a00d5879aa3c8abb39e965cd506a2e07f6c3f0e001e` |
 
 64-bit (x86-64), with glibc 2.28 or later: Debian 10, Ubuntu 18.10, RHEL 8 and newer. The packages are not signed.
 
-Not in the version for Linux yet: playing music in the preview, dragging files to other programs, HEIC and AVIF pictures, phones and cameras as devices of their own, and the right-click commands of other programs.
+For phones and cameras the packages `gvfs-backends` and `libmtp-runtime` (Debian, Ubuntu), or `gvfs-mtp` and `gvfs-gphoto2` (Fedora, RHEL), are recommended; the .deb and .rpm name them.
 
-Tested on Ubuntu 22.04 (GNOME) only. The .rpm was not installed on a real system yet, and Windows shares and the work as administrator (`pkexec`) were checked less than the rest.
+Not in the version for Linux yet: playing music in the preview, dragging files to other programs, HEIC and AVIF pictures, and the right-click commands of other programs.
+
+Tested on Ubuntu 22.04 (GNOME) only. Phones were tested with a simulated one, not with a real one yet. The .rpm was not installed on a real system yet, and Windows shares and the work as administrator (`pkexec`) were checked less than the rest.
 
 On X11 without a graphics card (many virtual machines), the window manager of GNOME 42 keeps some memory for every redraw of any OpenGL window, so also of this one. In a Wayland session this was not seen.
+
+### What's new in 1.2.9 (Linux, since 1.2.3)
+
+- Phones and cameras connected over USB are in This PC, with their free space: open, copy, move, delete, rename and create folders. A phone has to be unlocked and allow access to its files.
+- Phones: a folder with thousands of pictures opens at once, because the phone is asked for the whole folder in one go: with a simulated phone and 2,000 pictures in 0.2 seconds, against 11 seconds through the desktop's own access. It works with "Transferring files" and with "Transferring images".
+- Phones: the small pictures appear in Large icons and Extra large icons, and the details pane and the photo viewer show the pictures of the phone.
+- Phones: while QuickExplorer shows a phone, other file managers do not; half a minute after the last use, or when something is written on the phone, it goes back to the desktop.
+- Transfers: copying with the built-in engine can be paused, resumed and cancelled, also to and from SFTP, SCP, FTP, NFS, S3 and phones.
+- Transfers: the new list under Tools > Transfers (Ctrl+J) shows what is running, paused, finished, failed or interrupted. What was interrupted, even by a crash or by pulling out the phone, can be continued from there. A file that somebody changed at the destination in the meantime is not overwritten.
+- Recycle Bin: emptying it shows a progress bar, can be stopped, and says what could not be deleted and why.
+- NFS: cancelling a transfer no longer disturbs the connection that shows the folders.
+- The gear for the general settings is larger.
 
 ### What's new in 1.2.9 (Windows)
 
